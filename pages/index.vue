@@ -1,10 +1,10 @@
 <script setup>
 useHead({ 
-    title: 'Phall | Full-stack Developer', 
+    title: 'EOM Phal | Full Stack Developer', 
     meta: [
         { 
             name: 'description', 
-            content: 'The portfolio of Phall, a full-stack developer building thoughtful digital experiences.' 
+            content: 'Explore EOM Phal’s portfolio of full-stack web applications, software architecture, and DevOps projects.' 
         }
     ] 
 });
