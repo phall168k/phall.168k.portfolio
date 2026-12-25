@@ -50,8 +50,8 @@ const projects = [
       <p class="mt-6 text-base leading-8 text-gray-500 sm:text-lg">A collection of professional, personal, and academic projects demonstrating my experience in full-stack development, software architecture, database management, and DevOps. Each one reflects my commitment to building scalable, secure, and user-friendly solutions to real-world problems.</p>
     </div>
 
-    <div class="mt-12 grid items-start gap-5 lg:grid-cols-2">
-      <article v-for="project in projects" :key="project.number" class="rounded-2xl border border-gray-200 bg-white p-6 sm:p-8">
+    <div class="mt-12 grid gap-5 lg:auto-rows-fr lg:grid-cols-2">
+      <article v-for="project in projects" :key="project.number" class="flex h-full flex-col rounded-2xl border border-gray-200 bg-white p-6 sm:p-8">
         <div class="flex items-center justify-between gap-4">
           <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-green-50 text-sm font-bold text-green-600">{{ project.number }}</span>
           <span class="rounded-full bg-green-50 px-3 py-1 text-xs font-medium text-green-700">{{ project.category }}</span>
@@ -63,10 +63,10 @@ const projects = [
           <p v-if="project.organization"><span class="font-semibold text-gray-700">Organization:</span> {{ project.organization }}</p>
           <p><span class="font-semibold text-gray-700">Role:</span> {{ project.role }}</p>
         </div>
-        <ul class="mt-6 flex flex-wrap gap-2" aria-label="Technologies">
+        <ul class="mb-6 mt-6 flex flex-wrap gap-2" aria-label="Technologies">
           <li v-for="technology in project.technologies" :key="technology" class="rounded-full border border-gray-100 bg-gray-50 px-3 py-1 text-xs font-medium text-gray-600">{{ technology }}</li>
         </ul>
-        <details class="group mt-6 border-t border-gray-100 pt-5">
+        <details class="group mt-auto border-t border-gray-100 pt-5">
           <summary class="cursor-pointer list-none text-sm font-semibold text-gray-700 marker:content-none">Key features <span class="ml-1 inline-block text-green-600 transition-transform group-open:rotate-180" aria-hidden="true">⌄</span></summary>
           <ul class="mt-4 space-y-2">
             <li v-for="feature in project.features" :key="feature" class="flex gap-2 text-sm leading-6 text-gray-500"><span class="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-green-400" aria-hidden="true"></span>{{ feature }}</li>
