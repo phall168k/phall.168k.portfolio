@@ -2,7 +2,7 @@
 const roles = [
   {
     period: 'Feb 2025 — Present', current: true,
-    company: 'ML Mongkul Realty Co., Ltd.', role: 'IT Support | Full Stack Development',
+    company: 'ML Mongkul Realty Co., Ltd.', role: 'Full Stack Development',
     location: 'Phnom Penh, Cambodia',
     description: 'Developing enterprise ERP solutions, business automation, RESTful APIs, and production infrastructure.',
     technologies: ['NestJS', 'Nuxt.js', 'Laravel', 'MySQL','PostgreSQL', 'TypeScript', 'Docker', 'CI/CD'],
