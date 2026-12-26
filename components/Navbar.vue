@@ -17,8 +17,8 @@ const links = [
       </a>
 
       <div class="hidden items-center gap-7 md:flex">
-        <a v-for="link in links" :key="link.href" :href="link.href" class="text-sm font-medium text-gray-600 transition hover:text-green-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-green-500">{{ link.label }}</a>
-        <a href="#contact" class="rounded-full bg-green-500 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-green-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-green-500">Let's talk <span aria-hidden="true">↗</span></a>
+        <a v-for="link in links" :key="link.href" :href="link.href" class="text-sm font-bold text-gray-600 transition hover:text-green-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-green-500">{{ link.label }}</a>
+        <a href="#contact" class="rounded-full bg-green-500 px-5 py-2.5 text-sm font-bold text-white transition hover:bg-green-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-green-500">Let's talk <span aria-hidden="true">↗</span></a>
       </div>
 
       <button type="button" class="flex h-10 w-10 items-center justify-center rounded-lg text-gray-700 hover:bg-green-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-green-500 md:hidden" :aria-expanded="menuOpen" aria-controls="mobile-navigation" :aria-label="menuOpen ? 'Close menu' : 'Open menu'" @click="menuOpen = !menuOpen">
