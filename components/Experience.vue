@@ -12,7 +12,6 @@ const roles = [
 
 <template>
   <section id="experience" class="relative isolate scroll-mt-20 border-t border-gray-100 py-20 md:py-28">
-    <SectionDecoration class="-z-10" />
     <div class="max-w-2xl">
       <p class="text-xs font-semibold uppercase tracking-[0.2em] text-green-500">My journey</p>
       <h2 class="mt-4 text-4xl font-bold tracking-tight text-gray-800 sm:text-5xl">Experience<span class="text-green-500">.</span></h2>

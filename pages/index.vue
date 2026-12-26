@@ -10,12 +10,15 @@ useHead({
 });
 </script>
 <template>
-  <div class="w-[80%] mx-auto">
+  <div class="relative isolate">
+    <SectionDecoration class="-z-10" />
+    <div class="w-[80%] mx-auto">
     <Hero />
     <About />
     <Skill />
     <Experience />
     <Project />
     <Contact />
-</div>
+    </div>
+  </div>
 </template>

@@ -1,6 +1,5 @@
 <template>
   <section id="about" class="relative isolate scroll-mt-20 border-t border-gray-100 py-20 md:py-28">
-    <SectionDecoration class="-z-10" />
     <div class="grid gap-10 md:grid-cols-[0.8fr_1.2fr] md:gap-16 lg:gap-24">
       <div>
         <p class="text-xs font-semibold uppercase tracking-[0.2em] text-green-500">Get to know me</p>

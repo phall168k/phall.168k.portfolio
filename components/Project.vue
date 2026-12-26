@@ -43,15 +43,14 @@ const projects = [
 
 <template>
   <section id="projects" class="relative isolate scroll-mt-20 border-t border-gray-100 py-20 md:py-28">
-    <SectionDecoration class="-z-10" />
     <div class="max-w-3xl">
       <p class="text-xs font-semibold uppercase tracking-[0.2em] text-green-500">Selected work</p>
       <h2 class="mt-4 text-4xl font-bold tracking-tight text-gray-800 sm:text-5xl">Featured projects<span class="text-green-500">.</span></h2>
       <p class="mt-6 text-base leading-8 text-gray-500 sm:text-lg">A collection of professional, personal, and academic projects demonstrating my experience in full-stack development, software architecture, database management, and DevOps. Each one reflects my commitment to building scalable, secure, and user-friendly solutions to real-world problems.</p>
     </div>
 
-    <div class="mt-12 grid gap-5 lg:auto-rows-fr lg:grid-cols-2">
-      <article v-for="project in projects" :key="project.number" class="flex h-full flex-col rounded-2xl border border-gray-200 bg-white p-6 sm:p-8">
+    <div class="mt-12 grid items-start gap-5 lg:grid-cols-2">
+      <article v-for="project in projects" :key="project.number" class="flex min-h-[36rem] flex-col rounded-2xl border border-gray-200 bg-white p-6 sm:p-8">
         <div class="flex items-center justify-between gap-4">
           <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-green-50 text-sm font-bold text-green-600">{{ project.number }}</span>
           <span class="rounded-full bg-green-50 px-3 py-1 text-xs font-medium text-green-700">{{ project.category }}</span>
